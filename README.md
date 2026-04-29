@@ -2,7 +2,6 @@
 
 > **Token-budget-aware Retrieval-Augmented Generation for medical literature queries.**
 
-**Team C1** — Aquib Raza Raja · Audrey Vazzana · Irfan Gazi · Kishan Agrahari · Boston Bailey · Liam Makela · Alex Varvil
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai&logoColor=white)
